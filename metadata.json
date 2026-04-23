@@ -1,0 +1,6 @@
+{
+  "name": "Neon Serpent Groove",
+  "description": "A dark neon aesthetic web app combining a retro Snake game with a built-in music player featuring AI generated dummy tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
